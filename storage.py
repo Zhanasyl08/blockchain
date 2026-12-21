@@ -22,7 +22,7 @@ def save_suggested(path_suggested, data_suggested):
 
 def load_suggested(path_suggested):  
     if not os.path.exists(path_suggested):  
-        genesis_suggested = make_block_suggested(0, None, "Genesis_artificial", ["Zhanassyl Omar ( google search helped)])  
+        genesis_suggested = make_block_suggested(0, None, "Genesis_artificial", ["Zhanassyl Omar ( google search helped)"])  
         save_suggested(path_suggested, {"blocks": [genesis_suggested], "waiting": []})  
     with open(path_suggested, encoding="utf-8") as file_suggested:  
         return json.load(file_suggested)  
