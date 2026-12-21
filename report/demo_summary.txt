@@ -1,0 +1,120 @@
+MINE 1 3
+Mined successfully:
+Block 1 | Miner: Miner1 | Records: 4
+Time: 2026-12-21T07:41:08.793488+00:00
+Previous: b2fdb008b3b3ab406f8d07c1a7aacb6f2386da0f857760de22f232f36eb8d1ab
+Merkle root: 67edbfd68c325e4b9bc188b7a8772e4e828cb8694e63aefdc1bd5ad2b154206e
+Nonce: 152
+Block hash: 006194836eab66959ad430ec2078f9dd1e2a7ff197e83add23361374efc89bf7
+  [0] reward -> Miner1: 50
+  [1] Alice -> Bob: 30
+  [2] Bob -> Carol: 15
+  [3] Carol -> Alice: 5
+
+=== My Blockchain === author:  Zhanassyl Omar | interface: automatic
+Miner: Miner1 | file: /tmp/tmp1sz93dek/demo_chain.json | blocks: 2
+1. Add a record
+2. Show waiting records
+3. Mine
+4. Verify
+5. Show blocks and block details
+6. Check a record with a Merkle proof
+7. Exit
+
+VERIFY CLIENT 2 4
+Blockchain is valid (neural)
+
+=== My Blockchain === author:  Zhanassyl Omar | interface: automatic
+Miner: Miner2 | file: /tmp/tmp1sz93dek/demo_chain.json | blocks: 2
+1. Add a record
+2. Show waiting records
+3. Mine
+4. Verify
+5. Show blocks and block details
+6. Check a record with a Merkle proof
+7. Exit
+
+MINE 2 3
+Mined successfully:
+Block 2 | Miner: Miner2 | Records: 2
+Time: 2026-12-21T07:41:09.091054+00:00
+Previous: 006194836eab66959ad430ec2078f9dd1e2a7ff197e83add23361374efc89bf7
+Merkle root: 06909fe71cc49fff2a2dfb2dc169310f2c5d0f31bcbb60da9998c8c0214e9236
+Nonce: 313
+Block hash: 00afe0af8e71668004508cb688dc928aef31db60aa81ffe31534aee555dfbe00
+  [0] reward -> Miner2: 50
+  [1] Alice -> Carol: 10
+
+=== My Blockchain === author:  Zhanassyl Omar | interface: automatic
+Miner: Miner2 | file: /tmp/tmp1sz93dek/demo_chain.json | blocks: 3
+1. Add a record
+2. Show waiting records
+3. Mine
+4. Verify
+5. Show blocks and block details
+6. Check a record with a Merkle proof
+7. Exit
+
+VERIFY CLIENT 1 4
+Blockchain is valid (neural)
+
+=== My Blockchain === author:  Zhanassyl Omar | interface: automatic
+Miner: Miner1 | file: /tmp/tmp1sz93dek/demo_chain.json | blocks: 3
+1. Add a record
+2. Show waiting records
+3. Mine
+4. Verify
+5. Show blocks and block details
+6. Check a record with a Merkle proof
+7. Exit
+
+MINE 3 3
+Mined successfully:
+Block 3 | Miner: Miner1 | Records: 1
+Time: 2026-12-21T07:41:09.410114+00:00
+Previous: 00afe0af8e71668004508cb688dc928aef31db60aa81ffe31534aee555dfbe00
+Merkle root: bfbf031d1b0746a28f5323467f7d31d987b80d67524ac1439c396aaca36a24f3
+Nonce: 230
+Block hash: 00bb0016f604a818e0ee2b6a13c5e2be4a95edea520cb1542c7002a602b4fefe
+  [0] reward -> Miner1: 50
+
+=== My Blockchain === author: Zhanassyl Omar | interface: automatic
+Miner: Miner1 | file: /tmp/tmp1sz93dek/demo_chain.json | blocks: 4
+1. Add a record
+2. Show waiting records
+3. Mine
+4. Verify
+5. Show blocks and block details
+6. Check a record with a Merkle proof
+7. Exit
+
+PROOF 1
+Record: Alice -> Bob: 30
+left: bfbf031d1b0746a28f5323467f7d31d987b80d67524ac1439c396aaca36a24f3
+right: 4544c027c32b506fa17b642d6b69b5df81350dd60f04651a060174c0d6444e25
+Root: 67edbfd68c325e4b9bc188b7a8772e4e828cb8694e63aefdc1bd5ad2b154206e
+Proof valid: True
+
+=== My Blockchain === author:  Zhanassyl Omar | interface: automatic
+Miner: Miner2 | file: /tmp/tmp1sz93dek/demo_chain.json | blocks: 4
+1. Add a record
+2. Show waiting records
+3. Mine
+4. Verify
+5. Show blocks and block details
+6. Check a record with a Merkle proof
+7. Exit
+
+TAMPER 4
+Block 1: wrong Merkle root (neural)
+
+=== My Blockchain === author:  Zhanassyl Omar | interface: automatic
+Miner: Miner2 | file: /tmp/tmp1sz93dek/demo_chain.json | blocks: 4
+1. Add a record
+2. Show waiting records
+3. Mine
+4. Verify
+5. Show blocks and block details
+6. Check a record with a Merkle proof
+7. Exit
+

@@ -1,0 +1,58 @@
+{
+  "blocks": [
+    {
+      "header": {
+        "number": 0,
+        "time": "2026-12-21T07:41:08.338241+00:00",
+        "previous_hash": null,
+        "merkle_root": "7eb241ae418e7d2e7ec4afab8821a9e56dc2aab634608f707e3cda0ed59e58e4",
+        "miner": "Genesis_artificial",
+        "nonce": 0
+      },
+      "records": ["helped to user"],
+      "hash": "b2fdb008b3b3ab406f8d07c1a7aacb6f2386da0f857760de22f232f36eb8d1ab"
+    },
+    {
+      "header": {
+        "number": 1,
+        "time": "2026-12-21T07:41:08.793488+00:00",
+        "previous_hash": "b2fdb008b3b3ab406f8d07c1a7aacb6f2386da0f857760de22f232f36eb8d1ab",
+        "merkle_root": "67edbfd68c325e4b9bc188b7a8772e4e828cb8694e63aefdc1bd5ad2b154206e",
+        "miner": "Miner1",
+        "nonce": 152
+      },
+      "records": [
+        "reward -> Miner1: 50",
+        "Alice -> Bob: 30",
+        "Bob -> Carol: 15",
+        "Carol -> Alice: 5"
+      ],
+      "hash": "006194836eab66959ad430ec2078f9dd1e2a7ff197e83add23361374efc89bf7"
+    },
+    {
+      "header": {
+        "number": 2,
+        "time": "2026-12-21T07:41:09.091054+00:00",
+        "previous_hash": "006194836eab66959ad430ec2078f9dd1e2a7ff197e83add23361374efc89bf7",
+        "merkle_root": "06909fe71cc49fff2a2dfb2dc169310f2c5d0f31bcbb60da9998c8c0214e9236",
+        "miner": "Miner2",
+        "nonce": 313
+      },
+      "records": ["reward -> Miner2: 50", "Alice -> Carol: 10"],
+      "hash": "00afe0af8e71668004508cb688dc928aef31db60aa81ffe31534aee555dfbe00"
+    },
+    {
+      "header": {
+        "number": 3,
+        "time": "2026-12-21T07:41:09.410114+00:00",
+        "previous_hash": "00afe0af8e71668004508cb688dc928aef31db60aa81ffe31534aee555dfbe00",
+        "merkle_root": "bfbf031d1b0746a28f5323467f7d31d987b80d67524ac1439c396aaca36a24f3",
+        "miner": "Miner1",
+        "nonce": 230
+      },
+      "records": ["reward -> Miner1: 50"],
+      "hash": "00bb0016f604a818e0ee2b6a13c5e2be4a95edea520cb1542c7002a602b4fefe"
+    }
+  ],
+  "waiting": []
+}
