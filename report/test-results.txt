@@ -1,0 +1,14 @@
+test_hash_merkle (test.Assignment2Tests.test_hash_merkle) ... ok
+test_invalid_output_owner_sum_and_duplicate (test.Assignment2Tests.test_invalid_output_owner_sum_and_duplicate) ... ok
+test_last_stake (test.Assignment2Tests.test_last_stake) ... ok
+test_rsa_small (test.Assignment2Tests.test_rsa_small) ... ok
+test_rsa_text (test.Assignment2Tests.test_rsa_text) ... ok
+test_signatures (test.Assignment2Tests.test_signatures) ... ok
+test_staking (test.Assignment2Tests.test_staking) ... ok
+test_transfer_and_pending_double_spend (test.Assignment2Tests.test_transfer_and_pending_double_spend) ... ok
+test_validation_attacks (test.Assignment2Tests.test_validation_attacks) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 11.211s
+
+OK

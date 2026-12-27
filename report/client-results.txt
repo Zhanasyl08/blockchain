@@ -1,0 +1,87 @@
+CLIENT 1
+
+=== Blockchain Assignment 2 | Proof of Stake ===
+File: /tmp/tmp2tjom7sm/chain_pos.json | Wallet: /tmp/tmp2tjom7sm/wallet_local.json | Blocks: 1
+1 Create account   2 Accounts/balances   3 Send coins
+4 Stake   5 Unstake   6 Create block   7 Verify
+8 Blocks   9 Transaction search   10 Account history
+11 Waiting list   12 Merkle proof   0 Exit
+View: virtual assistant
+Command: Account name: Address: abf4504ab3823546a4bd4ded491cbf3dbe8f8f581e3936eddf83704341fec178e39b1f4c28bf2dcad8dabb7f79a16bc7974639d34abb219bd103d58860891189:10001
+Faucet queued (100 coins)
+View: virtual assistant
+
+=== Blockchain Assignment 2 | Proof of Stake ===
+File: /tmp/tmp2tjom7sm/chain_pos.json | Wallet: /tmp/tmp2tjom7sm/wallet_local.json | Blocks: 1
+1 Create account   2 Accounts/balances   3 Send coins
+4 Stake   5 Unstake   6 Create block   7 Verify
+8 Blocks   9 Transaction search   10 Account history
+11 Waiting list   12 Merkle proof   0 Exit
+View: virtual assistant
+Command: Account name: Address: 9535041c365fdf8d7f3c1130c7eaa5a72dd1d011da6e0232c0c6a5001d74ec127ba92ad55eb32bdb1ea4b40aa96c0caf698e1130f2a3a6398e6098f75c7b7049:10001
+Faucet queued (100 coins)
+View: virtual assistant
+
+=== Blockchain Assignment 2 | Proof of Stake ===
+File: /tmp/tmp2tjom7sm/chain_pos.json | Wallet: /tmp/tmp2tjom7sm/wallet_local.json | Blocks: 1
+1 Create account   2 Accounts/balances   3 Send coins
+4 Stake   5 Unstake   6 Create block   7 Verify
+8 Blocks   9 Transaction search   10 Account history
+11 Waiting list   12 Merkle proof   0 Exit
+View: virtual assistant
+Command: Selected validator: Victor_bot
+Created block 1 2fb2f02fe3abea339b9c800f337cd986a23fbb0c93e406241a2b6779e81d42e0
+View: virtual assistant
+
+=== Blockchain Assignment 2 | Proof of Stake ===
+File: /tmp/tmp2tjom7sm/chain_pos.json | Wallet: /tmp/tmp2tjom7sm/wallet_local.json | Blocks: 2
+1 Create account   2 Accounts/balances   3 Send coins
+4 Stake   5 Unstake   6 Create block   7 Verify
+8 Blocks   9 Transaction search   10 Account history
+11 Waiting list   12 Merkle proof   0 Exit
+View: virtual assistant
+Command: Bob_artificial       Available:   100 Locked:     0  9535041c365f...49:10001
+Alice_artificial     Available:   100 Locked:     0  abf4504ab382...89:10001
+Victor_bot           Available:    10 Locked:    50  bb325e071805...67:10001
+View: virtual assistant
+
+=== Blockchain Assignment 2 | Proof of Stake ===
+File: /tmp/tmp2tjom7sm/chain_pos.json | Wallet: /tmp/tmp2tjom7sm/wallet_local.json | Blocks: 2
+1 Create account   2 Accounts/balances   3 Send coins
+4 Stake   5 Unstake   6 Create block   7 Verify
+8 Blocks   9 Transaction search   10 Account history
+11 Waiting list   12 Merkle proof   0 Exit
+View: virtual assistant
+Command: 
+CLIENT 2
+
+=== Blockchain Assignment 2 | Proof of Stake ===
+File: /tmp/tmp2tjom7sm/chain_pos.json | Wallet: /tmp/tmp2tjom7sm/wallet_local.json | Blocks: 2
+1 Create account   2 Accounts/balances   3 Send coins
+4 Stake   5 Unstake   6 Create block   7 Verify
+8 Blocks   9 Transaction search   10 Account history
+11 Waiting list   12 Merkle proof   0 Exit
+View: virtual assistant
+Command: Blockchain valid; total coins = 260
+View: virtual assistant
+
+=== Blockchain Assignment 2 | Proof of Stake ===
+File: /tmp/tmp2tjom7sm/chain_pos.json | Wallet: /tmp/tmp2tjom7sm/wallet_local.json | Blocks: 2
+1 Create account   2 Accounts/balances   3 Send coins
+4 Stake   5 Unstake   6 Create block   7 Verify
+8 Blocks   9 Transaction search   10 Account history
+11 Waiting list   12 Merkle proof   0 Exit
+View: virtual assistant
+Command: Bob_artificial       Available:   100 Locked:     0  9535041c365f...49:10001
+Alice_artificial     Available:   100 Locked:     0  abf4504ab382...89:10001
+Victor_bot           Available:    10 Locked:    50  bb325e071805...67:10001
+View: virtual assistant
+
+=== Blockchain Assignment 2 | Proof of Stake ===
+File: /tmp/tmp2tjom7sm/chain_pos.json | Wallet: /tmp/tmp2tjom7sm/wallet_local.json | Blocks: 2
+1 Create account   2 Accounts/balances   3 Send coins
+4 Stake   5 Unstake   6 Create block   7 Verify
+8 Blocks   9 Transaction search   10 Account history
+11 Waiting list   12 Merkle proof   0 Exit
+View: virtual assistant
+Command: 

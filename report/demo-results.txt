@@ -1,0 +1,26 @@
+RSA bits: 512 roundtrip: True
+Signature valid: True changed: False wrong key: False
+After faucet block:
+Victor_bot: available=10, locked=50
+Alice_artificial: available=100, locked=0
+Bob_artificial: available=100, locked=0
+After Alice sends Bob 30:
+Victor_bot: available=20, locked=50
+Alice_artificial: available=70, locked=0
+Bob_artificial: available=130, locked=0
+Rejected 500: Insufficient available/locked coins
+Rejected 130: Insufficient available/locked coins
+Validators in blocks: ['Victor_bot', 'Victor_bot', 'Victor_bot', 'Bob_artificial', 'Victor_bot', 'Bob_artificial', 'Bob_artificial', 'Bob_artificial', 'Bob_artificial', 'Bob_artificial']
+Blockchain valid; total coins = 350
+Victor_bot: available=40, locked=50
+Alice_artificial: available=75, locked=0
+Bob_artificial: available=135, locked=50
+changed_amount: Block 2: Invalid transaction ID or fields (llm)
+double_spend: Block 2: Duplicate transaction / double spend (llm)
+forged_signature: Block 2: Wrong transaction signature (llm)
+wrong_validator: Block 2: Wrong validator (llm)
+100-block experiment (after setup):
+Victor_bot: stake share 50%; blocks 43/100 (43%)
+Alice_artificial: stake share 30%; blocks 38/100 (38%)
+Bob_artificial: stake share 20%; blocks 19/100 (19%)
+Blockchain valid; total coins = 1270
