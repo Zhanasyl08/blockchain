@@ -1,5 +1,6 @@
-# Python runtime files
 __pycache__/
 *.pyc
-chain.json
+wallet*.json
+chain*.json
+demo_output/
 *.tmp
