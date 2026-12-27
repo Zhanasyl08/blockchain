@@ -1,67 +1,19 @@
-# AI requests
+Проверка граничных случаев UTXO / стейкинга:
 
-Создай мне архитектуру для создания этой заданий [ пдф файл ]
+Review transactions.py and ledger.py for double-spend, unconfirmed-change, and stake/unstake edge cases under the rule that pending transactions only reserve confirmed outputs.
 
-Жанасыл, для этого задания предлагаю данную архитектуру:
-blockchain-assignment-1/
-├── sha256.py
-├── merkle.py
-├── blockchain.py
-├── mining.py
-├── verification.py
-├── main.py
-├── chain.json
-├── tests/
-├── report/
-│ └── draft.md
-├── README.md
-└── PROMPTS.md
-Если вы уже создали архитектуру, могу начать с обьяснения как делать Task1?
+Тесты на атаки и целостность цепи:
 
-Как проверить версию пайтона?
+Suggest unit tests for test.py covering forged signatures, modified transaction amounts, double-spends, wrong validator block headers, and total supply mismatches on replay.
 
-В Shell пропишите команду:
-python -v
-Твоя версия хорошо подходит для задания!
+Детерминированный выбор валидатора:
 
-PS D:\assignment1> git add sha256.py
-warning: in the working copy of 'sha256.py', LF will be replaced by CRLF the next time Git touches it
-PS D:\assignment1> git commit -m "SHA-256"
-[main 020b62a] SHA-256
-1 file changed, 53 insertions(+)
-create mode 100644 sha256.py
-PS D:\assignment1> git push
-To https://github.com/Zhanasyl08/blockchain.git
-! [rejected] main -> main (non-fast-forward)
-error: failed to push some refs to 'https://github.com/Zhanasyl08/blockchain.git'
-hint: Updates were rejected because the tip of your current branch is behind
-hint: its remote counterpart. If you want to integrate the remote changes,
-hint: use 'git pull' before pushing again.
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
-PS D:\assignment1> git вот так выдает
+Explain any subtle bias or edge cases in stake-weighted validator selection using prev_hash and block_number, and how to make it reproducible in tests.
 
-Коммит SHA-256 успешно создан локально. Ошибка возникает только при отправке на GitHub.
+CLI и работа с двумя клиентами:
 
-non-fast-forward означает, что локальная и удалённая истории коммитов не совпадают.
+Help harden client.py input validation and error messages for invalid menu choices, missing wallet/chain files, and stale JSON reads between two terminals.
 
-1. Проверь обе истории
-   Выполни:
+Ревью документации и защиты:
 
-git fetch origin
-git --no-pager log --oneline --graph --all -15
-
-2. Если в новом репозитории нет нужных удалённых коммитов
-   И ты намеренно хочешь заменить его историю новой локальной историей, выполни:
-
-git push --force-with-lease -u origin main
-
-Внимание: эта команда заменит историю удалённой ветки main.
-
-3. После успешной отправки продолжай остальные коммиты
-   git add merkle.py
-   git commit -m "название"
-   git push
-
-Предупреждение LF will be replaced by CRLF — нормальное предупреждение Windows о формате переноса строк. Оно не мешает коммитам.
-
-Повторно коммитить sha256.py не нужно — коммит 020b62a уже создан.
+Turn this README and demo.py flow into a 3-minute live demo script with expected outputs and likely grader questions about textbook RSA limitations.
